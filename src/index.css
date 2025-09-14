@@ -1,0 +1,220 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Premium SaaS Design System - AI Chatbot SaaS 
+   Modern color palette with AI-focused blues and purples
+   All colors MUST be HSL for proper theming
+*/
+
+@layer base {
+  :root {
+    /* Base colors - Clean light theme */
+    --background: 0 0% 100%;
+    --foreground: 215 25% 27%;
+
+    /* Card system with subtle elevation */
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 27%;
+    --card-elevated: 220 20% 98%;
+
+    /* Popover system */
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
+
+    /* Primary - AI Blue gradient system */
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 221 83% 48%;
+    --primary-muted: 221 83% 53% / 0.1;
+
+    /* Secondary - Sophisticated purple */
+    --secondary: 260 75% 65%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 260 75% 60%;
+    --secondary-muted: 260 75% 65% / 0.1;
+
+    /* Muted system for subtle elements */
+    --muted: 220 13% 95%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Accent - Tech green for success states */
+    --accent: 142 76% 36%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Destructive - Modern red */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Border and input system */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 221 83% 53%;
+
+    /* Premium gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(221, 83%, 53%) 0%, hsl(260, 75%, 65%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(221, 83%, 53%) 0%, hsl(260, 75%, 65%) 50%, hsl(292, 84%, 61%) 100%);
+    --gradient-glass: linear-gradient(135deg, hsl(0, 0%, 100%, 0.25) 0%, hsl(0, 0%, 100%, 0.05) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(220, 20%, 99%) 0%, hsl(220, 13%, 95%) 100%);
+
+    /* Shadows - Elevated and premium */
+    --shadow-sm: 0 1px 3px hsl(221, 83%, 53%, 0.12), 0 1px 2px hsl(221, 83%, 53%, 0.08);
+    --shadow-md: 0 4px 12px hsl(221, 83%, 53%, 0.15), 0 2px 4px hsl(221, 83%, 53%, 0.1);
+    --shadow-lg: 0 10px 30px hsl(221, 83%, 53%, 0.2), 0 4px 8px hsl(221, 83%, 53%, 0.15);
+    --shadow-glow: 0 0 40px hsl(221, 83%, 53%, 0.3);
+
+    /* Glass morphism */
+    --glass-bg: hsl(0, 0%, 100%, 0.8);
+    --glass-border: hsl(0, 0%, 100%, 0.2);
+    --glass-shadow: 0 8px 32px hsl(0, 0%, 0%, 0.1);
+
+    /* Spacing and sizing */
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark theme - Premium dark with AI accents */
+    --background: 215 28% 8%;
+    --foreground: 210 40% 95%;
+
+    --card: 215 28% 10%;
+    --card-foreground: 210 40% 95%;
+    --card-elevated: 215 28% 12%;
+
+    --popover: 215 28% 10%;
+    --popover-foreground: 210 40% 95%;
+
+    --primary: 221 83% 58%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 221 83% 63%;
+    --primary-muted: 221 83% 58% / 0.15;
+
+    --secondary: 260 75% 70%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 260 75% 75%;
+    --secondary-muted: 260 75% 70% / 0.15;
+
+    --muted: 215 28% 14%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 142 76% 41%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 28% 18%;
+    --input: 215 28% 18%;
+    --ring: 221 83% 58%;
+
+    /* Dark gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(221, 83%, 58%) 0%, hsl(260, 75%, 70%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(221, 83%, 58%) 0%, hsl(260, 75%, 70%) 50%, hsl(292, 84%, 66%) 100%);
+    --gradient-glass: linear-gradient(135deg, hsl(0, 0%, 100%, 0.15) 0%, hsl(0, 0%, 100%, 0.03) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(215, 28%, 10%) 0%, hsl(215, 28%, 8%) 100%);
+
+    /* Dark shadows */
+    --shadow-sm: 0 1px 3px hsl(0, 0%, 0%, 0.2), 0 1px 2px hsl(0, 0%, 0%, 0.15);
+    --shadow-md: 0 4px 12px hsl(0, 0%, 0%, 0.25), 0 2px 4px hsl(0, 0%, 0%, 0.2);
+    --shadow-lg: 0 10px 30px hsl(0, 0%, 0%, 0.35), 0 4px 8px hsl(0, 0%, 0%, 0.25);
+    --shadow-glow: 0 0 40px hsl(221, 83%, 58%, 0.4);
+
+    /* Dark glass morphism */
+    --glass-bg: hsl(215, 28%, 10%, 0.8);
+    --glass-border: hsl(0, 0%, 100%, 0.1);
+    --glass-shadow: 0 8px 32px hsl(0, 0%, 0%, 0.3);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Glass morphism utility */
+  .glass {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  /* Premium gradient backgrounds */
+  .bg-gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .bg-gradient-subtle {
+    background: var(--gradient-subtle);
+  }
+
+  /* Enhanced shadows */
+  .shadow-premium {
+    box-shadow: var(--shadow-md);
+  }
+
+  .shadow-premium-lg {
+    box-shadow: var(--shadow-lg);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* Smooth transitions for all interactive elements */
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Premium hover effects */
+  .hover-lift:hover {
+    transform: translateY(-2px);
+  }
+
+  .hover-scale:hover {
+    transform: scale(1.02);
+  }
+
+  .hover-glow:hover {
+    box-shadow: var(--shadow-glow);
+  }
+}
